@@ -335,6 +335,7 @@ export function AdaptiveDecisionSpace({ edition = "prototype" }: AdaptiveDecisio
             <a href="mailto:ardavanmir@outlook.com">Email</a>
             <a href="https://linkedin.com/in/ardavanmir" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="/resume-ardavan-mir.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+            <a href="https://art.ardavanmir.com/">Art portfolio</a>
             <span><span className={styles.siglum} aria-hidden="true">V</span> Verified contact paths</span>
           </div>
         </footer>
